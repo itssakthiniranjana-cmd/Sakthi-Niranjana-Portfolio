@@ -3282,6 +3282,695 @@ dialog.video-dialog::backdrop {
   margin: 0;
 }
 
+/* ==========================================================================
+   7. Editorial Portrait Hero Section (Light & Dark Adaptive)
+   ========================================================================== */
+.hero-editorial-section {
+  padding-top: 9.8rem !important;
+  padding-bottom: 2.6rem !important;
+}
+
+@media (min-width: 992px) {
+  .hero-editorial-section {
+    padding-top: 10.6rem !important;
+    padding-bottom: 3.4rem !important;
+  }
+}
+
+.u-nowrap {
+  white-space: nowrap;
+}
+
+.hero-editorial-card {
+  position: relative;
+  border-radius: 2.6rem;
+  border: 1px solid var(--st-muted);
+  background:
+    radial-gradient(circle at 12% 14%, rgba(159, 139, 231, 0.14), transparent 40%),
+    radial-gradient(circle at 88% 18%, rgba(221, 241, 96, 0.16), transparent 38%),
+    var(--base-tint);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+[color-scheme="dark"] .hero-editorial-card {
+  background:
+    radial-gradient(circle at 12% 14%, rgba(159, 139, 231, 0.18), transparent 42%),
+    radial-gradient(circle at 88% 18%, rgba(221, 241, 96, 0.10), transparent 40%),
+    var(--base-tint);
+}
+
+.hero-editorial-header {
+  position: relative;
+  padding: 2.8rem 2rem 0.6rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .hero-editorial-header {
+    padding: 3.2rem 4.8rem 0.8rem;
+  }
+}
+
+.hero-editorial-intro {
+  max-width: 78rem;
+  margin: 0 auto;
+}
+
+.hero-editorial-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  font-size: 1.45rem;
+  font-weight: 500;
+  color: var(--t-medium);
+  margin: 0 0 1.2rem;
+}
+
+.hero-eyebrow-rule {
+  width: 2.4rem;
+  height: 2px;
+  border-radius: 999px;
+  background-color: #6a4fd4;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+[color-scheme="dark"] .hero-eyebrow-rule {
+  background-color: #ddf160;
+}
+
+.hero-editorial-title {
+  font-family: var(--_font-accent, 'Funnel Display', sans-serif);
+  font-weight: 600;
+  font-size: clamp(2.85rem, 5vw, 6.1rem);
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  color: var(--t-bright);
+  margin: 0 0 0.85rem;
+}
+
+.hero-editorial-title__accent {
+  color: #6a4fd4;
+  font-style: italic;
+}
+
+[color-scheme="dark"] .hero-editorial-title__accent {
+  color: #b9a8ff;
+}
+
+.hero-editorial-role {
+  font-size: clamp(1.6rem, 1.4vw, 1.95rem);
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--t-muted);
+  margin: 0;
+}
+
+/* Circular Hire Me Seal */
+.hero-hire-seal {
+  display: none;
+  position: absolute;
+  top: 3.2rem;
+  right: 3.6rem;
+  width: 9.2rem;
+  height: 9.2rem;
+  border-radius: 50%;
+  background-color: var(--base);
+  border: 1px solid var(--st-muted);
+  align-items: center;
+  justify-content: center;
+  text-decoration: none !important;
+  background-image: none !important;
+  box-shadow: 0 8px 24px rgba(22, 22, 22, 0.06);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+@media (min-width: 992px) {
+  .hero-hire-seal {
+    display: inline-flex;
+  }
+}
+
+.hero-hire-seal:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.hero-hire-seal:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.hero-hire-seal svg {
+  width: 8.8rem;
+  height: 8.8rem;
+}
+
+.hero-seal-text {
+  font-family: var(--_font-accent, 'Funnel Display', sans-serif);
+  font-size: 9.6px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  fill: var(--t-bright);
+}
+
+.hero-hire-seal__dot {
+  position: absolute;
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 50%;
+  background-color: #6a4fd4;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+[color-scheme="dark"] .hero-hire-seal__dot {
+  background-color: #ddf160;
+  color: #161616;
+}
+
+/* 3-Column Portrait Stage */
+.hero-editorial-stage {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.2rem;
+  align-items: end;
+  padding: 1rem 2rem 0;
+}
+
+@media (min-width: 768px) {
+  .hero-editorial-stage {
+    padding: 1.4rem 3.8rem 0;
+  }
+}
+
+@media (min-width: 992px) {
+  .hero-editorial-stage {
+    grid-template-columns: minmax(22rem, 1fr) minmax(36rem, 1.35fr) minmax(22rem, 1fr);
+    gap: 2.8rem;
+    padding: 1rem 4.4rem 0;
+  }
+}
+
+.hero-stage-left {
+  order: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.4rem;
+  padding-bottom: 2.8rem;
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  .hero-stage-left {
+    order: 1;
+    text-align: left;
+    padding-bottom: 3.8rem;
+    gap: 3.6rem;
+  }
+}
+
+.hero-quote-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  color: #6a4fd4;
+  margin-bottom: 0.8rem;
+}
+
+[color-scheme="dark"] .hero-quote-mark {
+  color: #ddf160;
+}
+
+.hero-stage-summary {
+  font-size: 1.55rem;
+  line-height: 1.58;
+  color: var(--t-medium);
+  margin: 0;
+}
+
+.hero-stage-proof {
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--st-muted);
+}
+
+.hero-proof-stat {
+  font-family: var(--_font-accent, 'Funnel Display', sans-serif);
+  font-size: clamp(2.1rem, 2.2vw, 2.7rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--t-bright);
+  margin: 0 0 0.4rem;
+}
+
+.hero-proof-label {
+  font-size: 1.35rem;
+  line-height: 1.45;
+  color: var(--t-muted);
+  margin: 0;
+}
+
+/* Center Portrait Stage + Adaptive Light/Dark Backdrop */
+.hero-stage-center {
+  order: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+@media (min-width: 992px) {
+  .hero-stage-center {
+    order: 2;
+  }
+}
+
+.hero-portrait-stage {
+  position: relative;
+  width: 100%;
+  max-width: 48rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-top: 0.4rem;
+}
+
+.hero-portrait-rim {
+  position: absolute;
+  inset: -12% -14% 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 52%, rgba(221, 241, 96, 0.24) 0%, rgba(159, 139, 231, 0.16) 40%, transparent 68%);
+  transition: background 0.25s ease, opacity 0.25s ease;
+}
+
+.hero-portrait-backdrop {
+  position: absolute;
+  bottom: 7.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 78%;
+  max-width: 34rem;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.98;
+}
+
+@media (min-width: 640px) {
+  .hero-portrait-backdrop {
+    bottom: 0;
+    width: 84%;
+    max-width: 36rem;
+  }
+}
+
+.hero-portrait-backdrop svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-shape-stop-1 {
+  stop-color: #b4a2f2;
+}
+
+.hero-shape-stop-2 {
+  stop-color: #7c63dc;
+}
+
+[color-scheme="dark"] .hero-shape-stop-1 {
+  stop-color: #ddf160;
+}
+
+[color-scheme="dark"] .hero-shape-stop-2 {
+  stop-color: #a996f4;
+}
+
+[color-scheme="dark"] .hero-portrait-backdrop {
+  opacity: 0.92;
+  filter: drop-shadow(0 0 36px rgba(159, 139, 231, 0.34));
+}
+
+[color-scheme="dark"] .hero-portrait-rim {
+  background: radial-gradient(ellipse 68% 58% at 50% 50%, rgba(221, 241, 96, 0.20) 0%, rgba(159, 139, 231, 0.26) 40%, transparent 70%);
+}
+
+.hero-portrait-img {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: clamp(25.5rem, 30vw, 35.5rem);
+  height: auto;
+  object-fit: contain;
+  object-position: bottom center;
+  margin-bottom: 0;
+  filter: drop-shadow(0 12px 24px rgba(22, 22, 22, 0.12));
+  transition: filter 0.25s ease;
+}
+
+[color-scheme="dark"] .hero-portrait-img {
+  filter:
+    drop-shadow(0 8px 28px rgba(159, 139, 231, 0.28))
+    brightness(1.03)
+    contrast(1.03);
+}
+
+/* Floating Action Dock Overlapping Bottom of Portrait */
+.hero-cta-dock {
+  position: relative;
+  z-index: 4;
+  margin-top: -3rem;
+  margin-bottom: 0.8rem;
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.55rem;
+  border-radius: 1.8rem;
+  background-color: rgba(255, 255, 255, 0.93);
+  border: 1px solid rgba(22, 22, 22, 0.14);
+  box-shadow: 0 14px 34px rgba(22, 22, 22, 0.16);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  max-width: 100%;
+}
+
+@media (min-width: 640px) {
+  .hero-cta-dock {
+    position: absolute;
+    bottom: 2.2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    flex-wrap: nowrap;
+    width: max-content;
+    border-radius: 999px;
+  }
+}
+
+[color-scheme="dark"] .hero-cta-dock {
+  background-color: rgba(22, 22, 28, 0.92);
+  border-color: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.58);
+}
+
+.hero-dock-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 3.8rem;
+  height: 3.8rem;
+  padding: 0 1.3rem;
+  border-radius: 999px;
+  font-family: var(--_font-accent, 'Funnel Display', sans-serif);
+  font-size: 1.32rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none !important;
+  background-image: none !important;
+  white-space: nowrap;
+  transition: transform 0.18s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.hero-dock-btn:focus-visible {
+  outline: 3px solid #9f8be7;
+  outline-offset: 2px;
+}
+
+.hero-dock-btn--primary {
+  background-color: #161616 !important;
+  color: #ffffff !important;
+  padding-right: 0.5rem;
+}
+
+.hero-dock-btn--primary:hover {
+  background-color: #6a4fd4 !important;
+  color: #ffffff !important;
+}
+
+.hero-dock-btn__circle {
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  background-color: #ddf160;
+  color: #161616;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+}
+
+[color-scheme="dark"] .hero-dock-btn--primary {
+  background-color: #ddf160 !important;
+  color: #161616 !important;
+}
+
+[color-scheme="dark"] .hero-dock-btn--primary:hover {
+  background-color: #b9a8ff !important;
+  color: #161616 !important;
+}
+
+[color-scheme="dark"] .hero-dock-btn__circle {
+  background-color: #161616;
+  color: #ffffff;
+}
+
+.hero-dock-btn--outline {
+  background-color: transparent;
+  color: #161616 !important;
+  border: 1.5px solid rgba(22, 22, 22, 0.22);
+}
+
+.hero-dock-btn--outline:hover {
+  background-color: rgba(159, 139, 231, 0.16);
+  border-color: #6a4fd4;
+}
+
+[color-scheme="dark"] .hero-dock-btn--outline {
+  color: #f5f5f7 !important;
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+[color-scheme="dark"] .hero-dock-btn--outline:hover {
+  background-color: rgba(185, 168, 255, 0.18);
+  border-color: #b9a8ff;
+}
+
+/* Right Skill Pills & Verified Profiles Column */
+.hero-stage-right {
+  order: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2.4rem;
+  padding-bottom: 2.8rem;
+}
+
+@media (min-width: 992px) {
+  .hero-stage-right {
+    align-items: flex-end;
+    padding-bottom: 3.8rem;
+    gap: 3.4rem;
+  }
+}
+
+.hero-pill-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 30rem;
+}
+
+@media (min-width: 992px) {
+  .hero-pill-cluster {
+    justify-content: flex-end;
+  }
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.6rem 1.25rem;
+  border-radius: 999px;
+  font-family: var(--_font-accent, 'Funnel Display', sans-serif);
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.hero-tag--dark {
+  background-color: #161616;
+  color: #ffffff;
+}
+
+[color-scheme="dark"] .hero-tag--dark {
+  background-color: #2b2936;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #f5f5f7;
+}
+
+.hero-tag--accent {
+  background-color: #9f8be7;
+  color: #161616;
+  font-weight: 600;
+}
+
+.hero-tag--lime {
+  background-color: #ddf160;
+  color: #161616;
+  font-weight: 600;
+}
+
+.hero-tag-emblem {
+  width: 3.1rem;
+  height: 3.1rem;
+  border-radius: 50%;
+  background-color: #6a4fd4;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+}
+
+[color-scheme="dark"] .hero-tag-emblem {
+  background-color: #ddf160;
+  color: #161616;
+}
+
+.hero-verified-profiles {
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  .hero-verified-profiles {
+    text-align: right;
+  }
+}
+
+.hero-profiles-label {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--t-muted);
+  margin: 0 0 0.8rem;
+}
+
+.hero-profiles-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.hero-social-circle {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #161616;
+  color: #ffffff !important;
+  font-size: 1.8rem;
+  text-decoration: none !important;
+  background-image: none !important;
+  transition: transform 0.18s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.hero-social-circle:hover {
+  transform: translateY(-2px);
+  background-color: #6a4fd4 !important;
+  color: #ffffff !important;
+}
+
+[color-scheme="dark"] .hero-social-circle {
+  background-color: #2b2936;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f5f5f7 !important;
+}
+
+[color-scheme="dark"] .hero-social-circle:hover {
+  background-color: #ddf160 !important;
+  border-color: #ddf160;
+  color: #161616 !important;
+}
+
+.hero-social-circle:focus-visible {
+  outline: 3px solid #9f8be7;
+  outline-offset: 2px;
+}
+
+/* Bottom Specialty Anchor Bar */
+.hero-specialty-bar {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 1.5rem 2.4rem;
+  background-color: #161616;
+  color: #ffffff;
+  font-family: var(--_font-accent, 'Funnel Display', sans-serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+[color-scheme="dark"] .hero-specialty-bar {
+  background-color: #22202b;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.hero-specialty-plus {
+  color: #ddf160;
+  display: inline-flex;
+  align-items: center;
+  font-size: 1.35rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-hire-seal,
+  .hero-dock-btn,
+  .hero-social-circle,
+  .hero-portrait-img,
+  .hero-portrait-rim {
+    transition: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .hero-editorial-card,
+  .hero-cta-dock,
+  .hero-dock-btn,
+  .hero-tag,
+  .hero-social-circle,
+  .hero-specialty-bar,
+  .hero-hire-seal {
+    border: 1px solid CanvasText !important;
+    background: Canvas !important;
+    color: CanvasText !important;
+  }
+}
+
+
 
 
 

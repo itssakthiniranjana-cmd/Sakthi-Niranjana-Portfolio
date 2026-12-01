@@ -27,10 +27,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600;700&family=Funnel+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" as="image" href="/img/hero/sakthi-portrait.png"/>
   <script src="https://unpkg.com/@phosphor-icons/web"></script>
 
   <link rel="stylesheet" href="/css/style.css"/>
-  <link rel="stylesheet" href="/css/custom.css?v=13"/>
+  <link rel="stylesheet" href="/css/custom.css?v=14"/>
 
   <script type="application/ld+json">{
     "@context": "https://schema.org",
@@ -235,78 +236,141 @@
   <!-- Page Content -->
   <main id="mxd-page-content" class="mxd-page-content" tabindex="-1">
 
-    <!-- Aesthetic Centered Hero Section -->
-    <section class="mxd-section mxd-hero-section hero-clean-section" aria-label="Introduction">
+    <!-- Editorial Portrait Hero Section -->
+    <section class="mxd-section mxd-hero-section hero-clean-section hero-editorial-section" aria-labelledby="hero-heading">
       <div class="mxd-container grid-container">
-        <div class="hero-aesthetic-surface">
-          <div class="hero-clarity-content">
-            <div class="hero-availability-row">
-              <span class="hero-availability-pill">
-                <span class="hero-status-dot" aria-hidden="true"></span>
-                Open to UI/UX &amp; Product Designer Roles (Remote / Hybrid)
+        <div class="hero-editorial-card">
+          <div class="hero-editorial-header">
+            <a class="hero-hire-seal" href="mailto:its.sakthiniranjana@gmail.com" aria-label="Open to UI/UX and Product Designer roles — Email Sakthi Niranjana S">
+              <svg viewBox="0 0 108 108" width="94" height="94" aria-hidden="true">
+                <defs>
+                  <path id="hero-seal-circle" d="M 54,54 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"/>
+                </defs>
+                <text class="hero-seal-text">
+                  <textPath href="#hero-seal-circle" startOffset="0%">OPEN TO WORK &#x2022; HIRE ME &#x2022; </textPath>
+                </text>
+              </svg>
+              <span class="hero-hire-seal__dot" aria-hidden="true">
+                <i class="ph-bold ph-arrow-up-right"></i>
               </span>
-              <span class="hero-availability-meta">
-                Chennai, India &bull; Senior UX/UI Designer at Flowhive solutions
-              </span>
-            </div>
+            </a>
 
-            <h1 class="hero-recruiter-title">
-              Sakthi Niranjana S
-              <span class="hero-recruiter-title__role">UI/UX &amp; Product Designer</span>
-            </h1>
+            <div class="hero-editorial-intro">
+              <p class="hero-editorial-eyebrow">
+                <span class="hero-eyebrow-rule" aria-hidden="true"></span>
+                <span>Senior UX/UI Designer at Flowhive solutions &bull; Open to Remote / Hybrid</span>
+              </p>
 
-            <p class="hero-recruiter-summary">
-              3+ years of experience (May 2023 &ndash; Present) designing Warehouse Management Systems (WMS), Supply Chain, Enterprise SaaS, internal HR platforms, design systems, and web and mobile products&mdash;from user research and wireframing through usability testing and developer handoff.
-            </p>
+              <h1 id="hero-heading" class="hero-editorial-title">
+                I&rsquo;m <span class="hero-editorial-title__accent">Sakthi <span class="u-nowrap">Niranjana S</span></span>
+              </h1>
 
-            <ul class="hero-domain-pills" aria-label="Core product domains">
-              <li>WMS &amp; Supply Chain</li>
-              <li>Enterprise SaaS</li>
-              <li>Design Systems</li>
-              <li>Web &amp; Mobile UX</li>
-            </ul>
-
-            <div class="hero-actions">
-              <a class="btn-anim btn btn-default btn-primary-accent slide-right-down" href="#projects">
-                <span class="btn-caption">
-                  <span class="btn-anim__block">View Selected Work</span>
-                  <span class="btn-anim__block" aria-hidden="true">View Selected Work</span>
-                </span>
-                <i class="ph-bold ph-arrow-down-right" aria-hidden="true"></i>
-              </a>
-
-              <a class="btn-anim btn btn-default btn-outline slide-right-up" href="/assets/Sakthi_Niranjana_S_Resume.pdf" download="Sakthi_Niranjana_S_Resume.pdf">
-                <span class="btn-caption">
-                  <span class="btn-anim__block">Download CV</span>
-                  <span class="btn-anim__block" aria-hidden="true">Download CV</span>
-                </span>
-                <i class="ph-bold ph-download-simple" aria-hidden="true"></i>
-              </a>
-
-              <a class="btn-anim btn btn-default btn-outline slide-right-up" href="mailto:its.sakthiniranjana@gmail.com">
-                <span class="btn-caption">
-                  <span class="btn-anim__block">Email Me</span>
-                  <span class="btn-anim__block" aria-hidden="true">Email Me</span>
-                </span>
-                <i class="ph-bold ph-envelope" aria-hidden="true"></i>
-              </a>
-            </div>
-
-            <div class="hero-profile-links" aria-label="Verified profiles">
-              <a href="https://www.linkedin.com/in/sakthi-nir" target="_blank" rel="noopener noreferrer">
-                <i class="ph-bold ph-linkedin-logo" aria-hidden="true"></i>
-                <span>LinkedIn</span>
-              </a>
-              <a href="https://www.behance.net/sakthinir" target="_blank" rel="noopener noreferrer">
-                <i class="ph-bold ph-behance-logo" aria-hidden="true"></i>
-                <span>Behance</span>
-              </a>
-              <a href="mailto:its.sakthiniranjana@gmail.com">
-                <i class="ph-bold ph-envelope-simple" aria-hidden="true"></i>
-                <span>its.sakthiniranjana@gmail.com</span>
-              </a>
+              <p class="hero-editorial-role">
+                UI/UX &amp; Product Designer based in Chennai, India
+              </p>
             </div>
           </div>
+
+          <div class="hero-editorial-stage">
+            <!-- Left Verified Focus Column -->
+            <div class="hero-stage-left">
+              <div class="hero-stage-note">
+                <span class="hero-quote-mark" aria-hidden="true"><i class="ph-fill ph-quotes"></i></span>
+                <p class="hero-stage-summary">
+                  Designing Warehouse Management Systems (WMS), Supply Chain, Enterprise SaaS, internal HR platforms, and design systems&mdash;from user research through developer handoff.
+                </p>
+              </div>
+
+              <div class="hero-stage-proof">
+                <p class="hero-proof-stat">3+ Years Experience</p>
+                <p class="hero-proof-label">May 2023 &ndash; Present &bull; End-to-End Product &amp; UI/UX Design</p>
+              </div>
+            </div>
+
+            <!-- Center Background-Removed Portrait + Adaptive Theme Stage + Floating CTA Dock -->
+            <div class="hero-stage-center">
+              <div class="hero-portrait-stage">
+                <div class="hero-portrait-rim" aria-hidden="true"></div>
+
+                <div class="hero-portrait-backdrop" aria-hidden="true">
+                  <svg viewBox="0 0 440 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M222 18C324 14 406 86 414 188C421 284 368 366 266 378C152 384 38 342 26 226C14 114 114 22 222 18Z" fill="url(#heroPortraitShapeGrad)"/>
+                    <defs>
+                      <linearGradient id="heroPortraitShapeGrad" x1="36" y1="24" x2="392" y2="356" gradientUnits="userSpaceOnUse">
+                        <stop class="hero-shape-stop-1" offset="0%"/>
+                        <stop class="hero-shape-stop-2" offset="100%"/>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+
+                <img
+                  class="hero-portrait-img"
+                  src="/img/hero/sakthi-portrait.png"
+                  width="721"
+                  height="760"
+                  fetchpriority="high"
+                  decoding="async"
+                  alt="Portrait of Sakthi Niranjana S, UI/UX and Product Designer"
+                />
+
+                <div class="hero-cta-dock" role="group" aria-label="Primary portfolio actions">
+                  <a class="hero-dock-btn hero-dock-btn--primary" href="#projects">
+                    <span>View Selected Work</span>
+                    <span class="hero-dock-btn__circle" aria-hidden="true"><i class="ph-bold ph-arrow-down-right"></i></span>
+                  </a>
+                  <a class="hero-dock-btn hero-dock-btn--outline" href="/assets/Sakthi_Niranjana_S_Resume.pdf" download="Sakthi_Niranjana_S_Resume.pdf">
+                    <span>Download CV</span>
+                    <i class="ph-bold ph-download-simple" aria-hidden="true"></i>
+                  </a>
+                  <a class="hero-dock-btn hero-dock-btn--outline" href="mailto:its.sakthiniranjana@gmail.com">
+                    <span>Email Me</span>
+                    <i class="ph-bold ph-envelope" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Verified Domain Tags & Social Profiles Column -->
+            <div class="hero-stage-right">
+              <div class="hero-pill-cluster" aria-label="Core design domains and tools">
+                <span class="hero-tag hero-tag--dark">WMS &amp; Supply Chain</span>
+                <span class="hero-tag hero-tag--accent">Enterprise SaaS</span>
+                <span class="hero-tag-emblem" aria-hidden="true"><i class="ph-bold ph-sparkle"></i></span>
+                <span class="hero-tag hero-tag--dark">Design Systems</span>
+                <span class="hero-tag hero-tag--lime">Figma &amp; Prototyping</span>
+                <span class="hero-tag hero-tag--dark">Web &amp; Mobile UX</span>
+              </div>
+
+              <div class="hero-verified-profiles">
+                <p class="hero-profiles-label">Verified Profiles</p>
+                <div class="hero-profiles-row">
+                  <a class="hero-social-circle" href="https://www.linkedin.com/in/sakthi-nir" target="_blank" rel="noopener noreferrer" aria-label="Sakthi Niranjana S on LinkedIn">
+                    <i class="ph-bold ph-linkedin-logo" aria-hidden="true"></i>
+                  </a>
+                  <a class="hero-social-circle" href="https://www.behance.net/sakthinir" target="_blank" rel="noopener noreferrer" aria-label="Sakthi Niranjana S on Behance">
+                    <i class="ph-bold ph-behance-logo" aria-hidden="true"></i>
+                  </a>
+                  <a class="hero-social-circle" href="mailto:its.sakthiniranjana@gmail.com" aria-label="Email Sakthi Niranjana S">
+                    <i class="ph-bold ph-envelope-simple" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Static Specialty Anchor Strip (Clean, readable HTML for recruiters & ATS) -->
+          <ul class="hero-specialty-bar" aria-label="Core UI/UX capabilities">
+            <li>WMS &amp; Supply Chain</li>
+            <li class="hero-specialty-plus" aria-hidden="true"><i class="ph-bold ph-plus"></i></li>
+            <li>Enterprise SaaS</li>
+            <li class="hero-specialty-plus" aria-hidden="true"><i class="ph-bold ph-plus"></i></li>
+            <li>Design Systems</li>
+            <li class="hero-specialty-plus" aria-hidden="true"><i class="ph-bold ph-plus"></i></li>
+            <li>User Research</li>
+            <li class="hero-specialty-plus" aria-hidden="true"><i class="ph-bold ph-plus"></i></li>
+            <li>Web &amp; Mobile UX</li>
+          </ul>
         </div>
       </div>
     </section>
