@@ -30,7 +30,7 @@
   <script src="https://unpkg.com/@phosphor-icons/web"></script>
 
   <link rel="stylesheet" href="/css/style.css"/>
-  <link rel="stylesheet" href="/css/custom.css?v=10"/>
+  <link rel="stylesheet" href="/css/custom.css?v=12"/>
 
   <script type="application/ld+json">{
     "@context": "https://schema.org",
@@ -160,7 +160,7 @@
   <main id="mxd-page-content" class="mxd-page-content inner-page-content" tabindex="-1">
 
     <!-- Page Header -->
-    <section class="mxd-section mxd-section-inner-headline padding-headline-pre-stack" aria-labelledby="work-heading">
+    <section class="mxd-section mxd-section-inner-headline works-headline-section" aria-labelledby="work-heading">
       <div class="mxd-container grid-container">
         <div class="mxd-block">
           <div class="container-fluid px-0">
@@ -179,7 +179,7 @@
                     <h1 id="work-heading" class="inner-headline__title">
                       Selected UI/UX &amp; product work
                     </h1>
-                    <div class="inner-headline__descr" style="margin-top:2rem;">
+                    <div class="inner-headline__descr works-headline-descr">
                       <p class="inner-headline__text t-small-mobile">
                         Each project opens a dedicated detail page on this site first, with clear project-type labels and separate links to live products or Behance case studies.
                       </p>
@@ -193,33 +193,41 @@
       </div>
     </section>
 
-    <!-- Featured Highlights (2x2 Grid linking to /work/<slug>) -->
-    <section class="mxd-section" aria-label="Featured highlights" style="padding-bottom:6rem;">
+    <!-- Featured Highlights (Full-width Flowhive Spotlight + 3 balanced project cards) -->
+    <section class="mxd-section works-featured-section" aria-label="Featured highlights">
       <div class="mxd-container grid-container">
         <div class="mxd-block mxd-grid-item no-margin">
-          <div class="projects-stack">
-            <!-- Card 1: Black-and-Purple Enterprise WMS/SaaS Feature -->
-            <div class="stack-item">
-              <div class="mxd-projects-stack__inner dark-purple-card__surface" style="height:100%; padding:3.2rem !important; justify-content:space-between !important;">
-                <div>
+          <div class="projects-stack works-featured-grid">
+            <!-- Card 1: Black-and-Purple Enterprise WMS/SaaS Spotlight -->
+            <div class="stack-item stack-item--spotlight">
+              <div class="mxd-projects-stack__inner dark-purple-card__surface works-spotlight-card">
+                <div class="works-spotlight-card__main">
                   <div class="dark-purple-card__top">
                     <span class="dark-purple-card__badge">Enterprise UX &bull; NDA Scope</span>
                     <span class="dark-purple-card__period">Feb 2026 &ndash; Present</span>
                   </div>
-                  <h2 class="dark-purple-card__title" style="font-size:clamp(2.2rem, 2.2vw, 2.9rem);">
+                  <h2 class="dark-purple-card__title works-spotlight-card__title">
                     <a href="/work/wms-supply-chain-saas" style="color:#ffffff; text-decoration:none;">
                       WMS, Supply Chain &amp; SaaS Systems &mdash; Flowhive solutions
                     </a>
                   </h2>
-                  <p class="dark-purple-card__descr" style="margin-bottom:1.8rem;">
+                  <p class="dark-purple-card__descr">
                     Leading end-to-end UX/UI across WMS, Supply Chain, and SaaS products: user research, competitor analysis, wireframing, prototyping, design systems, usability testing, and developer handoff.
                   </p>
                 </div>
-                <div class="dark-purple-card__footer">
-                  <a class="dark-purple-card__link" href="/work/wms-supply-chain-saas">
-                    <span>View Project Details</span>
-                    <i class="ph-bold ph-arrow-right" aria-hidden="true"></i>
-                  </a>
+                <div class="works-spotlight-card__aside">
+                  <ul class="dark-purple-card__tags" aria-label="Core deliverables">
+                    <li>WMS &amp; Supply Chain</li>
+                    <li>Design Systems</li>
+                    <li>Usability Testing</li>
+                    <li>Agile / Scrum</li>
+                  </ul>
+                  <div class="dark-purple-card__footer" style="border-top:none; padding-top:0;">
+                    <a class="dark-purple-card__link" href="/work/wms-supply-chain-saas">
+                      <span>View Project Details</span>
+                      <i class="ph-bold ph-arrow-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>

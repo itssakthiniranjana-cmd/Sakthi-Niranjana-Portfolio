@@ -648,7 +648,10 @@ body:not(.page-loaded) .mxd-logo__signature {
 
 .mxd-menu__data a {
   color: #ffffff !important;
-  text-decoration: underline !important;
+  background-color: rgba(159, 139, 231, 0.22);
+  padding: 0.15rem 0.65rem;
+  border-radius: 0.6rem;
+  text-decoration: none !important;
 }
 
 /* Submenu toggle */
@@ -794,21 +797,30 @@ body:not(.page-loaded) .mxd-logo__signature {
 
 .mxd-project-item__media {
   overflow: hidden !important;
-  border-radius: var(--_radius-m) !important;
+  border-radius: 2.2rem !important;
   position: relative !important;
   border: 1px solid var(--st-muted);
   height: auto !important;
   min-height: 0 !important;
   aspect-ratio: 16 / 10;
-  background-color: var(--base-shade);
+  background-color: var(--base-tint);
 }
 
 .mxd-project-item__preview {
   width: 100% !important;
   height: 100% !important;
   min-height: 0 !important;
+  border-radius: 0 !important;
+  transform: scale(1.015);
   background-position: top center !important;
   background-size: cover !important;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mxd-project-item__media:hover .mxd-project-item__preview {
+    transform: scale(1.04);
+  }
 }
 
 /* Ensure project card overlays remain legible over bright photos */
@@ -988,24 +1000,26 @@ body:not(.page-loaded) .mxd-logo__signature {
   line-height: 1.55 !important;
 }
 
-/* Contact Hero Email Link (.btn-line-headline) - Accessible contrast */
+/* Contact Hero Email Link (.btn-line-headline) - Highlighted pill style without underline */
 .btn-line-headline {
   font-family: var(--_font-accent, 'Funnel Display', sans-serif) !important;
-  font-weight: 500 !important;
-  font-size: clamp(1.8rem, 4.8vw, 2.4rem) !important;
+  font-weight: 600 !important;
+  font-size: clamp(1.75rem, 3.8vw, 2.2rem) !important;
   line-height: 1.25 !important;
-  letter-spacing: -0.02em !important;
+  letter-spacing: -0.015em !important;
   color: var(--t-bright) !important;
+  background-color: rgba(159, 139, 231, 0.16) !important;
+  border: 1px solid rgba(159, 139, 231, 0.4) !important;
+  border-radius: 999px !important;
+  padding: 0.7rem 1.8rem !important;
   margin-top: 1.6rem !important;
-  margin-bottom: 2.4rem !important;
+  margin-bottom: 2.2rem !important;
   display: inline-flex !important;
   align-items: center !important;
   gap: 0.8rem !important;
   max-width: 100% !important;
-  text-decoration: underline !important;
-  text-underline-offset: 0.22em;
-  text-decoration-thickness: 2px;
-  transition: color 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  text-decoration: none !important;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease !important;
 }
 
 .btn-line-headline .btn-caption {
@@ -1016,7 +1030,7 @@ body:not(.page-loaded) .mxd-logo__signature {
 }
 
 .btn-line-headline i {
-  font-size: 0.85em !important;
+  font-size: 0.9em !important;
   line-height: 1 !important;
   flex-shrink: 0 !important;
   transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
@@ -1024,12 +1038,16 @@ body:not(.page-loaded) .mxd-logo__signature {
 
 .no-touch .btn-line-headline:hover,
 .btn-line-headline:hover {
-  color: #4c2fc9 !important;
+  background-color: var(--additional) !important;
+  color: #161616 !important;
+  border-color: #161616 !important;
 }
 
 [color-scheme="dark"] .no-touch .btn-line-headline:hover,
 [color-scheme="dark"] .btn-line-headline:hover {
-  color: var(--accent) !important;
+  background-color: var(--accent) !important;
+  color: #161616 !important;
+  border-color: var(--accent) !important;
 }
 
 .no-touch .btn-line-headline:hover i,
@@ -1252,9 +1270,14 @@ body:not(.page-loaded) .mxd-logo__signature {
   justify-content: flex-start !important;
   background-color: var(--base-tint) !important;
   border: 1px solid var(--st-muted);
-  border-radius: var(--_radius-l) !important;
+  border-radius: 2.2rem !important;
   overflow: hidden !important;
   text-decoration: none;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.mxd-projects-stack__inner:hover {
+  border-color: var(--accent);
 }
 
 .mxd-projects-stack__image {
@@ -1266,6 +1289,7 @@ body:not(.page-loaded) .mxd-logo__signature {
   aspect-ratio: 16 / 10;
   flex-shrink: 0;
   overflow: hidden;
+  border-radius: 0 !important;
   border-bottom: 1px solid var(--st-muted);
   background-color: var(--base-shade);
 }
@@ -1275,6 +1299,8 @@ body:not(.page-loaded) .mxd-logo__signature {
   height: 100%;
   object-fit: cover;
   object-position: top center;
+  border-radius: 0 !important;
+  transform: scale(1.015);
   display: block;
 }
 
@@ -2274,27 +2300,42 @@ dialog.video-dialog::backdrop {
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 1.4rem;
-  margin-top: 2.4rem;
-  padding-top: 1.8rem;
+  gap: 1rem;
+  margin-top: 2.6rem;
+  padding-top: 2rem;
   border-top: 1px solid var(--st-muted);
-  font-size: 1.55rem;
+  font-size: 1.48rem;
   color: var(--t-muted);
 }
 
 .hero-profile-links a {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
-  min-height: 4.4rem;
+  gap: 0.65rem;
+  min-height: 4rem;
+  padding: 0.4rem 1.35rem;
+  border-radius: 999px;
+  background-color: rgba(159, 139, 231, 0.14);
+  border: 1px solid rgba(159, 139, 231, 0.34);
   color: var(--t-bright);
   font-weight: 500;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
+  text-decoration: none !important;
+  background-image: none !important;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-.hero-profile-links a:hover {
-  color: var(--t-muted);
+.hero-profile-links a:hover,
+.hero-profile-links a:focus-visible {
+  background-color: var(--additional);
+  color: #161616;
+  border-color: #161616;
+}
+
+[color-scheme="dark"] .hero-profile-links a:hover,
+[color-scheme="dark"] .hero-profile-links a:focus-visible {
+  background-color: var(--accent);
+  color: #161616;
+  border-color: var(--accent);
 }
 
 @media (max-width: 575.98px) {
@@ -2307,12 +2348,13 @@ dialog.video-dialog::backdrop {
 .dark-purple-card__surface {
   background: radial-gradient(circle at 92% 14%, rgba(159, 139, 231, 0.28), transparent 46%), #161616 !important;
   border: 1.5px solid #9f8be7 !important;
-  border-radius: var(--_radius-m);
-  padding: 3.4rem;
+  border-radius: 2.2rem !important;
+  padding: 3.2rem;
   color: #ffffff;
   display: flex;
   flex-direction: column;
   gap: 1.8rem;
+  overflow: hidden;
 }
 
 .dark-purple-card__top {
@@ -2388,17 +2430,25 @@ dialog.video-dialog::backdrop {
   display: inline-flex;
   align-items: center;
   gap: 0.8rem;
-  min-height: 4.4rem;
+  min-height: 4.2rem;
+  padding: 0.45rem 1.4rem;
+  border-radius: 999px;
+  background-color: rgba(221, 241, 96, 0.14);
+  border: 1px solid rgba(221, 241, 96, 0.4);
   color: #ddf160 !important;
   font-family: var(--_font-accent, 'Funnel Display', sans-serif);
-  font-size: 1.6rem;
+  font-size: 1.5rem;
   font-weight: 600;
-  text-decoration: none;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-.dark-purple-card__link:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.25em;
+.dark-purple-card__link:hover,
+.dark-purple-card__link:focus-visible {
+  background-color: #ddf160;
+  color: #161616 !important;
+  border-color: #ddf160;
+  text-decoration: none !important;
 }
 
 /* Experience & ATS Cards */
@@ -2417,8 +2467,8 @@ dialog.video-dialog::backdrop {
 .ats-card {
   background: var(--base-tint);
   border: 1px solid var(--st-muted);
-  border-radius: var(--_radius-m);
-  padding: 3.4rem;
+  border-radius: 2.2rem;
+  padding: 3.2rem;
   height: 100%;
 }
 
@@ -2437,7 +2487,7 @@ dialog.video-dialog::backdrop {
   font-size: 1.95rem;
   line-height: 1.3;
   color: var(--t-bright);
-  margin: 0 0 0.6rem;
+  margin: 0 0 0.8rem;
 }
 
 .ats-group p {
@@ -2447,10 +2497,38 @@ dialog.video-dialog::backdrop {
   margin: 0;
 }
 
-.ats-group a {
-  color: var(--t-bright);
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
+.ats-group a,
+.inline-link-highlight,
+.work-facts-card a,
+.home-faq-item a {
+  color: var(--t-bright) !important;
+  text-decoration: none !important;
+  background-image: none !important;
+  background-color: rgba(159, 139, 231, 0.16) !important;
+  padding: 0.15rem 0.65rem;
+  border-radius: 0.55rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ats-group a:hover,
+.ats-group a:focus-visible,
+.inline-link-highlight:hover,
+.inline-link-highlight:focus-visible,
+.work-facts-card a:hover,
+.work-facts-card a:focus-visible,
+.home-faq-item a:hover,
+.home-faq-item a:focus-visible {
+  background-color: var(--additional);
+  color: #161616 !important;
+}
+
+[color-scheme="dark"] .ats-group a:hover,
+[color-scheme="dark"] .inline-link-highlight:hover,
+[color-scheme="dark"] .work-facts-card a:hover,
+[color-scheme="dark"] .home-faq-item a:hover {
+  background-color: var(--accent);
+  color: #161616 !important;
 }
 
 /* ==========================================================================
@@ -2480,8 +2558,19 @@ dialog.video-dialog::backdrop {
 
 .work-breadcrumb a {
   color: var(--t-bright);
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
+  text-decoration: none !important;
+  background-image: none !important;
+  background-color: rgba(159, 139, 231, 0.14);
+  padding: 0.2rem 0.7rem;
+  border-radius: 0.6rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.work-breadcrumb a:hover,
+.work-breadcrumb a:focus-visible {
+  background-color: var(--additional);
+  color: #161616;
 }
 
 .work-detail-title {
@@ -2524,7 +2613,7 @@ dialog.video-dialog::backdrop {
 }
 
 .work-detail-media {
-  border-radius: var(--_radius-m);
+  border-radius: 2.2rem;
   overflow: hidden;
   border: 1px solid var(--st-muted);
   background: var(--base-tint);
@@ -2537,6 +2626,8 @@ dialog.video-dialog::backdrop {
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: top center;
+  border-radius: 0;
+  transform: scale(1.01);
   display: block;
 }
 
@@ -2732,6 +2823,388 @@ dialog.video-dialog::backdrop {
   object-fit: contain;
   object-position: center center;
   background-color: #f8fafd;
+  transform: none;
+}
+
+/* ==========================================================================
+   1. Aesthetic Hero Surface
+   ========================================================================== */
+.hero-clean-section {
+  padding-top: 11.5rem !important;
+  padding-bottom: 3.6rem !important;
+}
+
+@media (min-width: 992px) {
+  .hero-clean-section {
+    padding-top: 13.5rem !important;
+    padding-bottom: 4.4rem !important;
+  }
+}
+
+.hero-aesthetic-surface {
+  position: relative;
+  border-radius: 2.6rem;
+  border: 1px solid var(--st-muted);
+  background:
+    radial-gradient(circle at 14% 16%, rgba(159, 139, 231, 0.16), transparent 44%),
+    radial-gradient(circle at 86% 20%, rgba(221, 241, 96, 0.18), transparent 42%),
+    var(--base-tint);
+  padding: 4rem 2.4rem;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .hero-aesthetic-surface {
+    padding: 5.4rem 4.8rem;
+  }
+}
+
+[color-scheme="dark"] .hero-aesthetic-surface {
+  background:
+    radial-gradient(circle at 14% 16%, rgba(159, 139, 231, 0.2), transparent 44%),
+    radial-gradient(circle at 86% 20%, rgba(221, 241, 96, 0.12), transparent 42%),
+    var(--base-tint);
+}
+
+.hero-status-dot {
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  background-color: #161616;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.hero-domain-pills {
+  margin-bottom: 2.6rem;
+}
+
+/* ==========================================================================
+   2. Skills & Tools Bento Grid + Chips UI
+   ========================================================================== */
+.skills-bento-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 992px) {
+  .skills-bento-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.skills-bento-card {
+  background-color: var(--base-tint);
+  border: 1px solid var(--st-muted);
+  border-radius: 2.2rem;
+  padding: 2.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.skills-bento-card__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.4rem;
+}
+
+.skills-bento-card__head h3 {
+  font-size: 2.1rem;
+  line-height: 1.25;
+  color: var(--t-bright);
+  margin: 0 0 0.4rem;
+}
+
+.skills-bento-card__sub {
+  font-size: 1.45rem;
+  line-height: 1.45;
+  color: var(--t-muted);
+  margin: 0;
+}
+
+.skills-bento-card__icon {
+  width: 4.4rem;
+  height: 4.4rem;
+  border-radius: 1.2rem;
+  background-color: rgba(159, 139, 231, 0.16);
+  border: 1px solid rgba(159, 139, 231, 0.35);
+  color: var(--t-bright);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.skills-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills-chip-list li {
+  padding: 0.55rem 1.25rem;
+  border-radius: 999px;
+  background-color: var(--base);
+  border: 1px solid var(--st-muted);
+  color: var(--t-bright);
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+/* ==========================================================================
+   3. Consistent Card Corner Radius & Highlighted Link Titles
+   ========================================================================== */
+.mxd-project-item__name a {
+  background: none !important;
+  text-decoration: none !important;
+  display: inline-block;
+  border-radius: 1rem;
+  padding: 0.2rem 0.6rem;
+  margin-left: -0.6rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.mxd-project-item__name a:hover,
+.mxd-project-item__name a:focus-visible {
+  background-color: rgba(159, 139, 231, 0.16) !important;
+}
+
+.home-faq-item,
+.work-facts-card,
+.work-meta-card,
+.work-pager__card {
+  border-radius: 2.2rem !important;
+}
+
+.archive-thumb-frame {
+  border-radius: 1.2rem !important;
+}
+
+/* ==========================================================================
+   4. Single Hairline Dividers (Remove Double-Line Borders on Lists)
+   ========================================================================== */
+.mxd-projects-list__border,
+.mxd-awards-list__border,
+.mxd-approach-list__border {
+  display: none !important;
+}
+
+.mxd-projects-list:hover > .mxd-projects-list__item:not(:hover) {
+  opacity: 0.75 !important;
+}
+
+.mxd-projects-list__item,
+.mxd-awards-list__item,
+.mxd-approach-list__item {
+  margin-top: 0 !important;
+  padding: 0 !important;
+  border-bottom: 1px solid var(--st-muted) !important;
+  transition: background-color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.mxd-projects-list__item:first-of-type,
+.mxd-awards-list__item:first-of-type,
+.mxd-approach-list__item:first-of-type {
+  border-top: 1px solid var(--st-muted) !important;
+}
+
+.mxd-projects-list__item:hover,
+.mxd-awards-list__item:hover {
+  background-color: rgba(159, 139, 231, 0.08);
+}
+
+/* ==========================================================================
+   5. Work Page Flowhive Spotlight Resize & Headline Breathing Space
+   ========================================================================== */
+.works-headline-section {
+  padding-bottom: 5rem !important;
+}
+
+.works-headline-descr {
+  margin-top: 2.2rem !important;
+  margin-bottom: 1.2rem !important;
+}
+
+.works-featured-section {
+  padding-top: 0 !important;
+  padding-bottom: 5.5rem !important;
+}
+
+.works-featured-grid {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 2.4rem !important;
+}
+
+@media (min-width: 768px) {
+  .works-featured-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .stack-item--spotlight {
+    grid-column: 1 / -1 !important;
+  }
+}
+
+@media (min-width: 1100px) {
+  .works-featured-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+.works-spotlight-card {
+  padding: 3.2rem 3.4rem !important;
+  height: auto !important;
+  display: grid !important;
+  grid-template-columns: 1fr;
+  gap: 2.4rem;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .works-spotlight-card {
+    grid-template-columns: 1.55fr 1fr;
+    gap: 3.6rem;
+  }
+}
+
+.works-spotlight-card__title {
+  font-size: clamp(2.3rem, 2.3vw, 3rem) !important;
+  margin-bottom: 1rem !important;
+}
+
+.works-spotlight-card__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  align-items: flex-start;
+}
+
+/* ==========================================================================
+   6. Compact Bento Footer (Remove 650px Empty White Space on All Pages)
+   ========================================================================== */
+.mxd-footer {
+  padding: 2.6rem 0 3.2rem !important;
+  margin-top: 1rem !important;
+  border-top: 1px solid var(--st-muted);
+}
+
+.mxd-footer__footer-blocks {
+  max-width: 1320px !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 2rem !important;
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 1.4rem !important;
+}
+
+@media (min-width: 992px) {
+  .mxd-footer__footer-blocks {
+    grid-template-columns: 1fr 1.25fr 1fr !important;
+  }
+}
+
+.footer-blocks__column {
+  height: auto !important;
+  min-height: 0 !important;
+  gap: 1rem !important;
+}
+
+.footer-blocks__card,
+.footer-blocks__card.fullheight-card,
+.footer-blocks__card.fill-card {
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 1.8rem 2.2rem !important;
+  gap: 1rem !important;
+  border-radius: 2rem !important;
+  border: 1px solid var(--st-muted) !important;
+}
+
+.footer-blocks__card.fullheight-card {
+  height: 100% !important;
+  justify-content: space-between;
+}
+
+.footer-blocks__block {
+  gap: 1.2rem !important;
+}
+
+.footer-blocks__title-l {
+  font-size: 2rem !important;
+  line-height: 1.2 !important;
+}
+
+.footer-blocks__title-m {
+  font-size: 1.85rem !important;
+  line-height: 1.25 !important;
+}
+
+.footer-nav {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, max-content)) !important;
+  gap: 0.4rem 2.2rem !important;
+}
+
+.footer-nav__link {
+  font-size: 1.65rem !important;
+  padding: 0.3rem 0.75rem !important;
+  border-radius: 0.8rem;
+  text-decoration: none !important;
+  background-image: none !important;
+}
+
+.footer-nav__link:hover,
+.footer-socials__link:hover,
+.footer-blocks__card p a:hover {
+  background-color: var(--additional) !important;
+  color: #161616 !important;
+}
+
+.footer-blocks__card a,
+.footer-socials__link {
+  text-decoration: none !important;
+  background-image: none !important;
+  border-radius: 0.6rem;
+  padding: 0.15rem 0.45rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.footer-socials {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  gap: 0.6rem 0.8rem !important;
+}
+
+.footer-socials__link {
+  font-size: 1.5rem !important;
+  background-color: rgba(159, 139, 231, 0.14) !important;
+  padding: 0.4rem 1.15rem !important;
+  border-radius: 999px !important;
+}
+
+.footer-quick-actions {
+  gap: 0.6rem !important;
+}
+
+.footer-quick-actions__row {
+  margin-top: 0.4rem !important;
+}
+
+.footer-quick-actions__row a {
+  border-radius: 999px !important;
+  padding: 0.5rem 1.35rem !important;
+  min-height: 3.8rem !important;
+  background-image: none !important;
 }
 
 
