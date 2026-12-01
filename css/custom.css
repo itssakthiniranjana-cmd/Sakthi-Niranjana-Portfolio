@@ -66,7 +66,8 @@ svg {
 body:not(.page-loaded) a,
 body:not(.page-loaded) button,
 body:not(.page-loaded) .btn,
-body:not(.page-loaded) .hamburger__line {
+body:not(.page-loaded) .hamburger__line,
+body:not(.page-loaded) .mxd-logo__signature {
   transition: none !important;
 }
 
@@ -439,7 +440,38 @@ body:not(.page-loaded) .hamburger__line {
 }
 
 .mxd-logo:hover {
-  opacity: 0.95;
+  opacity: 0.85;
+}
+
+.mxd-logo__signature {
+  height: 3.4rem;
+  width: auto;
+  max-width: 15rem;
+  display: block;
+  object-fit: contain;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transition: transform 0.25s ease, opacity 0.25s ease, filter 0.25s ease;
+}
+
+@media (min-width: 768px) {
+  .mxd-logo__signature {
+    height: 4.2rem;
+    max-width: 19.5rem;
+  }
+}
+
+.mxd-logo:hover .mxd-logo__signature {
+  transform: scale(1.02);
+}
+
+[color-scheme="light"] .mxd-logo__signature {
+  filter: none;
+}
+
+[color-scheme="dark"] .mxd-logo__signature {
+  filter: brightness(0) invert(0.98);
 }
 
 .mxd-logo__image {
