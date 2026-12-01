@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Business Growth SaaS — B2B Conversion Landing Page &amp; KPI Hierarchy">
+  <defs>
+    <linearGradient id="bg-business-growth-cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121a16"/>
+      <stop offset="100%" stop-color="#1d2b24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg-business-growth-cover)"/>
+  <circle cx="990" cy="140" r="220" fill="#ddf160" fill-opacity="0.14"/>
+  <circle cx="170" cy="680" r="190" fill="#9f8be7" fill-opacity="0.12"/>
+  <rect x="84" y="84" width="310" height="42" rx="21" fill="#ddf160"/>
+  <text x="239" y="111" text-anchor="middle" font-family="'Funnel Display', system-ui, sans-serif" font-size="16" font-weight="700" fill="#161616">UI CONCEPT • BEHANCE</text>
+  <text x="84" y="218" font-family="'Funnel Display', system-ui, sans-serif" font-size="64" font-weight="700" fill="#ffffff" letter-spacing="-1.5">Business Growth SaaS</text>
+  <text x="84" y="274" font-family="'Funnel Sans', system-ui, sans-serif" font-size="28" font-weight="400" fill="#cfd4dc">B2B Conversion Landing Page &amp; KPI Hierarchy</text>
+  <g transform="translate(84, 340)">
+    
+    <rect x="0" y="0" width="660" height="330" rx="20" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+    <circle cx="32" cy="28" r="7" fill="#ddf160"/><circle cx="56" cy="28" r="7" fill="#9f8be7"/><circle cx="80" cy="28" r="7" fill="#ffffff" fill-opacity="0.35"/>
+    <line x1="0" y1="52" x2="660" y2="52" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+    <rect x="28" y="76" width="140" height="224" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
+    <rect x="44" y="96" width="96" height="12" rx="6" fill="#ddf160"/>
+    <rect x="44" y="126" width="108" height="10" rx="5" fill="#ffffff" fill-opacity="0.35"/>
+    <rect x="44" y="150" width="88" height="10" rx="5" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="44" y="174" width="100" height="10" rx="5" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="192" y="76" width="440" height="104" rx="14" fill="#ddf160" fill-opacity="0.16" stroke="#ddf160" stroke-opacity="0.4"/>
+    <rect x="216" y="100" width="220" height="16" rx="8" fill="#ffffff" fill-opacity="0.8"/>
+    <rect x="216" y="130" width="140" height="28" rx="14" fill="#ddf160"/>
+    <rect x="192" y="198" width="136" height="102" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
+    <rect x="344" y="198" width="136" height="102" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
+    <rect x="496" y="198" width="136" height="102" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
+    <rect x="692" y="0" width="340" height="330" rx="20" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+    <rect x="724" y="34" width="150" height="16" rx="8" fill="#9f8be7"/>
+    <rect x="724" y="74" width="276" height="44" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
+    <rect x="724" y="134" width="276" height="44" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
+    <rect x="724" y="194" width="276" height="44" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)"/>
+    <rect x="724" y="254" width="180" height="40" rx="20" fill="#ddf160"/>
+    
+  </g>
+  <text x="84" y="742" font-family="'Funnel Display', system-ui, sans-serif" font-size="19" font-weight="600" fill="#ddf160">behance.net/gallery/209805327</text>
+</svg>
