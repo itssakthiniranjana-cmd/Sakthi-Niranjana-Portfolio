@@ -87,6 +87,12 @@
       if (navWrap) {
         navWrap.classList.toggle('active_menu', isOpen);
         navWrap.style.pointerEvents = isOpen ? 'auto' : 'none';
+        navWrap.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+        if (isOpen) {
+          navWrap.removeAttribute('inert');
+        } else {
+          navWrap.setAttribute('inert', '');
+        }
       }
 
       [main, footer].forEach((region) => {
@@ -109,9 +115,13 @@
     };
 
     // Ensure drawer starts inert when closed
-    const { menuWrap } = getElements();
-    if (menuWrap && !document.body.classList.contains('nav-open')) {
-      menuWrap.setAttribute('inert', '');
+    const { menuWrap, navWrap } = getElements();
+    if (!document.body.classList.contains('nav-open')) {
+      if (menuWrap) menuWrap.setAttribute('inert', '');
+      if (navWrap) {
+        navWrap.setAttribute('inert', '');
+        navWrap.setAttribute('aria-hidden', 'true');
+      }
     }
 
     window.togglePortfolioMenu = (e) => {
@@ -138,8 +148,8 @@
         return;
       }
 
-      const menuLink = e.target.closest('.mxd-menu__wrapper a');
-      if (menuLink) {
+      const menuLink = e.target.closest('.mxd-menu__wrapper a, .mxd-header__nav a');
+      if (menuLink && document.body.classList.contains('nav-open')) {
         syncDrawerState(false, false);
       }
     });

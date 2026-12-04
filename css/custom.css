@@ -397,6 +397,7 @@ body:not(.page-loaded) .mxd-logo__signature {
   align-items: center;
   padding: 2.2rem 3rem;
   background-color: transparent;
+  transform: none;
   transition: background-color 0.3s ease, padding 0.3s ease, box-shadow 0.3s ease;
   pointer-events: auto;
 }
@@ -1102,6 +1103,9 @@ body:not(.page-loaded) .mxd-logo__signature {
 
 .mxd-header__nav {
   display: none;
+  position: relative;
+  z-index: 210 !important;
+  pointer-events: auto;
 }
 
 @media (min-width: 992px) {
@@ -1121,6 +1125,7 @@ body:not(.page-loaded) .mxd-logo__signature {
 }
 
 .header-nav__link {
+  position: relative;
   display: inline-flex;
   align-items: center;
   min-height: 4.4rem;
@@ -1131,6 +1136,8 @@ body:not(.page-loaded) .mxd-logo__signature {
   font-weight: 500;
   color: var(--t-bright);
   text-decoration: none;
+  cursor: pointer;
+  pointer-events: auto;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -1141,6 +1148,19 @@ body:not(.page-loaded) .mxd-logo__signature {
 .header-nav__link[aria-current="page"] {
   background-color: var(--base-opp);
   color: var(--base);
+}
+
+.nav-open .header-nav__link {
+  color: #ffffff;
+}
+
+.nav-open .header-nav__link:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.nav-open .header-nav__link[aria-current="page"] {
+  background-color: #ddf160;
+  color: #161616;
 }
 
 .mxd-nav__hamburger {
